@@ -174,3 +174,4 @@ For bug reports or feature requests, please [create an issue](https://github.com
 ## ⭐ Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Ralex91/Rahoot&type=date&legend=bottom-right)](https://www.star-history.com/#Ralex91/Rahoot&type=date&legend=bottom-right)
+
